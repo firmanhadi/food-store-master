@@ -1,0 +1,21 @@
+outlet_layer,distance_from,stratum,band,residents,share_residents,n_warung,share_warung,warung_per_10k
+semarang_outlets_best_scrape.parquet,market,all,0-250 m,97270,0.0531,427,0.0827,43.9
+semarang_outlets_best_scrape.parquet,market,all,250-500 m,254971,0.1392,760,0.1471,29.81
+semarang_outlets_best_scrape.parquet,market,all,500-1000 m,560397,0.3059,1601,0.3099,28.57
+semarang_outlets_best_scrape.parquet,market,all,> 1000 m,919282,0.5018,2378,0.4603,25.87
+semarang_outlets_best_scrape.parquet,minimarket,all,0-100 m,239777,0.1309,1111,0.2151,46.33
+semarang_outlets_best_scrape.parquet,minimarket,all,100-250 m,678148,0.3702,2028,0.3926,29.9
+semarang_outlets_best_scrape.parquet,minimarket,all,250-500 m,601784,0.3285,1448,0.2803,24.06
+semarang_outlets_best_scrape.parquet,minimarket,all,> 500 m,312211,0.1704,579,0.1121,18.55
+semarang_outlets_best_scrape.parquet,minimarket,low density third,0-100 m,46873,0.0768,381,0.1675,81.28
+semarang_outlets_best_scrape.parquet,minimarket,low density third,100-250 m,158614,0.2598,712,0.3131,44.89
+semarang_outlets_best_scrape.parquet,minimarket,low density third,250-500 m,217327,0.3559,674,0.2964,31.01
+semarang_outlets_best_scrape.parquet,minimarket,low density third,> 500 m,187784,0.3075,507,0.223,27.0
+semarang_outlets_best_scrape.parquet,minimarket,middle density third,0-100 m,64009,0.1048,291,0.2135,45.46
+semarang_outlets_best_scrape.parquet,minimarket,middle density third,100-250 m,208407,0.3413,605,0.4439,29.03
+semarang_outlets_best_scrape.parquet,minimarket,middle density third,250-500 m,226529,0.371,422,0.3096,18.63
+semarang_outlets_best_scrape.parquet,minimarket,middle density third,> 500 m,111726,0.183,45,0.033,4.03
+semarang_outlets_best_scrape.parquet,minimarket,high density third,0-100 m,128895,0.2111,439,0.2871,34.06
+semarang_outlets_best_scrape.parquet,minimarket,high density third,100-250 m,311128,0.5095,711,0.465,22.85
+semarang_outlets_best_scrape.parquet,minimarket,high density third,250-500 m,157927,0.2586,352,0.2302,22.29
+semarang_outlets_best_scrape.parquet,minimarket,high density third,> 500 m,12701,0.0208,27,0.0177,21.26

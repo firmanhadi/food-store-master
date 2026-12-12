@@ -1,17 +1,17 @@
 kecamatan,n_places_scraped,n_existing_chain_minimarket,n_refound_by_scrape,share_refound,n_toko_kelontong_scraped,n_toko_kelontong_named
-Banyumanik,2847,95,75,0.7895,395,251
-Candisari,879,33,28,0.8485,150,101
-Gajahmungkur,1105,38,32,0.8421,152,101
-Gayamsari,820,28,22,0.7857,162,107
+Banyumanik,2997,95,75,0.7895,414,263
+Candisari,1003,33,28,0.8485,174,118
+Gajahmungkur,1256,38,32,0.8421,169,115
+Gayamsari,934,28,22,0.7857,189,129
 Genuk,2571,45,32,0.7111,445,281
-Gunung Pati,3167,40,35,0.875,466,304
-Mijen,2841,62,51,0.8226,397,277
-Ngaliyan,3687,64,56,0.875,484,330
-Pedurungan,2662,85,64,0.7529,532,336
-Semarang Barat,2258,75,61,0.8133,349,226
-Semarang Selatan,822,42,33,0.7857,128,76
-Semarang Tengah,940,57,34,0.5965,58,29
-Semarang Timur,734,27,22,0.8148,121,72
-Semarang Utara,1187,33,23,0.697,286,220
-Tembalang,3428,76,64,0.8421,542,347
+Gunung Pati,3307,40,35,0.875,488,322
+Mijen,2844,62,51,0.8226,397,277
+Ngaliyan,3751,64,56,0.875,501,341
+Pedurungan,2713,85,64,0.7529,548,347
+Semarang Barat,2521,75,62,0.8267,387,255
+Semarang Selatan,918,42,34,0.8095,151,96
+Semarang Tengah,1097,57,38,0.6667,89,45
+Semarang Timur,862,27,22,0.8148,150,89
+Semarang Utara,1454,33,24,0.7273,336,256
+Tembalang,3455,76,64,0.8421,548,351
 Tugu,815,24,20,0.8333,108,74

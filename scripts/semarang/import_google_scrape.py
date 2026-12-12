@@ -33,6 +33,8 @@ What it does
      supermarket        added unless a supermarket is within MATCH_M
      toko_kelontong     added unless a toko_kelontong is within DEDUP_M (50 m)
      pasar              added as src='gscrape'; the analysis script dedupes markets itself
+   A master-only chain point that the scrape re-finds gets src=best:master+gscrape; the
+   ones left as best:master are confirmed by no Google source and are doubtful.
    Places flagged CLOSED are not added. The meaning of that flag (permanent or temporary)
    is not verified.
 5. Reports how much of the existing chain layer the scrape re-finds, by kecamatan. A low
@@ -41,7 +43,10 @@ What it does
 Licence: Google-derived points cannot be republished as points. Use them for statistics
 only; published maps stay on OSM/Overture points (same rule as the tobacco study).
 
-Outputs: data/semarang/google_scrape_stores.parquet          slim, all in-city places
+Outputs: <scrape folder>/semarang_stores_google_combined.csv  every unique place from
+                                                             all scans, in or out of the
+                                                             city, without contact fields
+         data/semarang/google_scrape_stores.parquet          slim, all in-city places
          data/semarang/semarang_outlets_best_scrape.parquet  merged outlet layer
          docs/semarang/verify_google-scrape-coverage.csv     by kecamatan
          docs/semarang/verify_google-scrape-categories.csv   Google category x assigned cat
@@ -168,6 +173,11 @@ def kecamatan_of(lat, lon):
 
 csv.field_size_limit(10 ** 9)
 recs, seen, n_raw, n_dup, n_out = [], set(), 0, 0, 0
+combined = []
+OUT_COMBINED = os.path.join(os.path.dirname(RAW[0]), "semarang_stores_google_combined.csv")
+COMBINED_COLS = ["place_id", "name", "google_category", "assigned_cat", "chain", "latitude",
+                 "longitude", "kecamatan", "address", "review_count", "review_rating",
+                 "open_hours", "closed", "google_maps_link"]
 def raw_rows():
     for path in RAW:
         with open(path, newline="", encoding="utf-8-sig") as f:
@@ -187,11 +197,16 @@ if True:
         except ValueError:
             continue
         k = kecamatan_of(lat, lon)
+        name = (r["title"] or "").strip()
+        cat, chain, signal = classify(name, r["category"])
+        combined.append([pid, name, r["category"], cat or "", chain or "", lat, lon, k or "",
+                         r["address"], int(float(r["review_count"] or 0)),
+                         float(r["review_rating"] or 0),
+                         "" if r["open_hours"] in ("", "{}") else r["open_hours"],
+                         int(r["status"].strip().upper() == "CLOSED"), r["link"]])
         if k is None:
             n_out += 1
             continue
-        name = (r["title"] or "").strip()
-        cat, chain, signal = classify(name, r["category"])
         recs.append({
             "place_id": pid, "name": name, "g_category": r["category"], "cat": cat,
             "chain": chain, "name_signal": signal, "lat": lat, "lon": lon, "kec": k,
@@ -201,7 +216,13 @@ if True:
             "closed": r["status"].strip().upper() == "CLOSED",
         })
 
+with open(OUT_COMBINED, "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f)
+    w.writerow(COMBINED_COLS)
+    w.writerows(combined)
+
 h("Scrape")
+print(f"  combined CSV: {OUT_COMBINED} ({len(combined):,} unique places)")
 print("  files: " + ", ".join(os.path.basename(p) for p in RAW))
 print(f"  rows {n_raw:,}; duplicate place ids {n_dup:,}; outside Kota Semarang {n_out:,}; "
       f"kept {len(recs):,}")
@@ -286,6 +307,19 @@ h("Merge into the outlet layer")
 print(f"  {'category':22s} {'existing':>9s} {'in scrape':>10s} {'added':>7s}")
 for label, n_base, n_cand, n_new in merge_log:
     print(f"  {label:22s} {n_base:>9,} {n_cand:>10,} {n_new:>7,}")
+
+# A master-only chain point (src best:master: no Google Places point within MATCH_M when
+# the chain layer was built) that the scrape now re-finds is marked as confirmed. The rest
+# stay best:master; two Google sources miss them, so the analysis can drop them.
+m_only = [b for b in base if b["src"] == "best:master" and b["chain"] not in (None, "other")]
+n_conf = 0
+for ch in {b["chain"] for b in m_only}:
+    grp = [b for b in m_only if b["chain"] == ch]
+    for b, d in zip(grp, nearest(grp, [r for r in recs if r["chain"] == ch])):
+        if d <= MATCH_M:
+            b["src"] = "best:master+gscrape"
+            n_conf += 1
+print(f"\n  master-only chain points: {len(m_only):,}, of which the scrape confirms {n_conf:,}")
 
 merged = [(b["cat"], b["name"], b["src"], b["lat"], b["lon"]) for b in base] + \
          [(r["cat"], r["name"], "gscrape", r["lat"], r["lon"]) for r in added]

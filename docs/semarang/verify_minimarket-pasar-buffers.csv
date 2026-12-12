@@ -1,46 +1,55 @@
 outlet_layer,pasar_set,n_pasar,radius_m,chain,n_minimarket,n_within,share_within,n_pasar_with_minimarket,share_pasar_with_minimarket
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,all,1191,92,0.0772,45,0.7895
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,Alfamart,379,25,0.066,45,0.7895
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,all,1194,92,0.0771,45,0.7895
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,Alfamart,380,25,0.0658,45,0.7895
 semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,Indomaret,463,35,0.0756,45,0.7895
 semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,Alfamidi,27,2,0.0741,45,0.7895
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,other,322,30,0.0932,45,0.7895
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,all,1191,280,0.2351,55,0.9649
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,Alfamart,379,80,0.2111,55,0.9649
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,other,324,30,0.0926,45,0.7895
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,all,1194,281,0.2353,55,0.9649
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,Alfamart,380,81,0.2132,55,0.9649
 semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,Indomaret,463,108,0.2333,55,0.9649
 semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,Alfamidi,27,8,0.2963,55,0.9649
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,other,322,84,0.2609,55,0.9649
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,all,1191,679,0.5701,57,1.0
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,Alfamart,379,217,0.5726,57,1.0
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,other,324,84,0.2593,55,0.9649
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,all,1194,682,0.5712,57,1.0
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,Alfamart,380,218,0.5737,57,1.0
 semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,Indomaret,463,279,0.6026,57,1.0
 semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,Alfamidi,27,18,0.6667,57,1.0
-semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,other,322,165,0.5124,57,1.0
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,all,1191,131,0.11,70,0.7955
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,Alfamart,379,42,0.1108,70,0.7955
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,other,324,167,0.5154,57,1.0
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,all,1194,131,0.1097,70,0.7955
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,Alfamart,380,42,0.1105,70,0.7955
 semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,Indomaret,463,47,0.1015,70,0.7955
 semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,Alfamidi,27,2,0.0741,70,0.7955
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,other,322,40,0.1242,70,0.7955
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,all,1191,384,0.3224,86,0.9773
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,Alfamart,379,113,0.2982,86,0.9773
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,other,324,40,0.1235,70,0.7955
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,all,1194,386,0.3233,86,0.9773
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,Alfamart,380,114,0.3,86,0.9773
 semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,Indomaret,463,155,0.3348,86,0.9773
 semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,Alfamidi,27,11,0.4074,86,0.9773
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,other,322,105,0.3261,86,0.9773
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,all,1191,775,0.6507,88,1.0
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,Alfamart,379,243,0.6412,88,1.0
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,other,324,106,0.3272,86,0.9773
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,all,1194,778,0.6516,88,1.0
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,Alfamart,380,244,0.6421,88,1.0
 semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,Indomaret,463,312,0.6739,88,1.0
 semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,Alfamidi,27,20,0.7407,88,1.0
-semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,other,322,200,0.6211,88,1.0
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,250,all,1191,99,0.0831,49,0.7778
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,250,Alfamart,379,27,0.0712,49,0.7778
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,250,Indomaret,463,38,0.0821,49,0.7778
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,250,Alfamidi,27,2,0.0741,49,0.7778
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,250,other,322,32,0.0994,49,0.7778
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,500,all,1191,290,0.2435,60,0.9524
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,500,Alfamart,379,83,0.219,60,0.9524
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,500,Indomaret,463,113,0.2441,60,0.9524
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,500,Alfamidi,27,8,0.2963,60,0.9524
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,500,other,322,86,0.2671,60,0.9524
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,1000,all,1191,708,0.5945,63,1.0
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,1000,Alfamart,379,229,0.6042,63,1.0
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,1000,Indomaret,463,290,0.6263,63,1.0
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,1000,Alfamidi,27,18,0.6667,63,1.0
-semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,63,1000,other,322,171,0.5311,63,1.0
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,other,324,202,0.6235,88,1.0
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,250,all,1194,99,0.0829,49,0.7656
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,250,Alfamart,380,27,0.0711,49,0.7656
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,250,Indomaret,463,38,0.0821,49,0.7656
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,250,Alfamidi,27,2,0.0741,49,0.7656
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,250,other,324,32,0.0988,49,0.7656
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,500,all,1194,292,0.2446,61,0.9531
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,500,Alfamart,380,84,0.2211,61,0.9531
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,500,Indomaret,463,114,0.2462,61,0.9531
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,500,Alfamidi,27,8,0.2963,61,0.9531
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,500,other,324,86,0.2654,61,0.9531
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,1000,all,1194,713,0.5972,64,1.0
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,1000,Alfamart,380,230,0.6053,64,1.0
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,1000,Indomaret,463,290,0.6263,64,1.0
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,1000,Alfamidi,27,18,0.6667,64,1.0
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,1000,other,324,175,0.5401,64,1.0
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,250,"all, confirmed only",1098,84,0.0765,43,0.7544
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,500,"all, confirmed only",1098,255,0.2322,55,0.9649
+semarang_outlets_best_scrape.parquet,P1 OSM only,57,1000,"all, confirmed only",1098,620,0.5647,57,1.0
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,250,"all, confirmed only",1098,120,0.1093,68,0.7727
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,500,"all, confirmed only",1098,348,0.3169,86,0.9773
+semarang_outlets_best_scrape.parquet,P2 OSM + Overture,88,1000,"all, confirmed only",1098,712,0.6485,88,1.0
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,250,"all, confirmed only",1098,90,0.082,47,0.7344
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,500,"all, confirmed only",1098,266,0.2423,61,0.9531
+semarang_outlets_best_scrape.parquet,P3 OSM + Google scrape,64,1000,"all, confirmed only",1098,650,0.592,64,1.0
