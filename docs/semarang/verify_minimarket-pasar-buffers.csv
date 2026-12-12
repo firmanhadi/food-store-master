@@ -1,0 +1,25 @@
+pasar_set,n_pasar,radius_m,chain,n_minimarket,n_within,share_within,n_pasar_with_minimarket,share_pasar_with_minimarket
+P1 OSM only,57,250,all,949,73,0.0769,41,0.7193
+P1 OSM only,57,250,Alfamart,362,25,0.0691,41,0.7193
+P1 OSM only,57,250,Indomaret,443,32,0.0722,41,0.7193
+P1 OSM only,57,250,other,144,16,0.1111,41,0.7193
+P1 OSM only,57,500,all,949,230,0.2424,53,0.9298
+P1 OSM only,57,500,Alfamart,362,77,0.2127,53,0.9298
+P1 OSM only,57,500,Indomaret,443,99,0.2235,53,0.9298
+P1 OSM only,57,500,other,144,54,0.375,53,0.9298
+P1 OSM only,57,1000,all,949,569,0.5996,57,1.0
+P1 OSM only,57,1000,Alfamart,362,210,0.5801,57,1.0
+P1 OSM only,57,1000,Indomaret,443,264,0.5959,57,1.0
+P1 OSM only,57,1000,other,144,95,0.6597,57,1.0
+P2 OSM + Overture,88,250,all,949,107,0.1128,62,0.7045
+P2 OSM + Overture,88,250,Alfamart,362,42,0.116,62,0.7045
+P2 OSM + Overture,88,250,Indomaret,443,44,0.0993,62,0.7045
+P2 OSM + Overture,88,250,other,144,21,0.1458,62,0.7045
+P2 OSM + Overture,88,500,all,949,318,0.3351,81,0.9205
+P2 OSM + Overture,88,500,Alfamart,362,108,0.2983,81,0.9205
+P2 OSM + Overture,88,500,Indomaret,443,146,0.3296,81,0.9205
+P2 OSM + Overture,88,500,other,144,64,0.4444,81,0.9205
+P2 OSM + Overture,88,1000,all,949,640,0.6744,88,1.0
+P2 OSM + Overture,88,1000,Alfamart,362,234,0.6464,88,1.0
+P2 OSM + Overture,88,1000,Indomaret,443,297,0.6704,88,1.0
+P2 OSM + Overture,88,1000,other,144,109,0.7569,88,1.0
