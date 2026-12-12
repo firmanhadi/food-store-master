@@ -67,7 +67,8 @@ from shapely.prepared import prep
 from semarang_food_rules import (B2B_ENTITY, CHAINS, EATERY, FOOD_SIGNAL,
                                  FORMAT_MINIMARKET, FORMAT_SUPERMARKET, NON_FOOD)
 
-RAW = sys.argv[1:] or sorted(glob.glob("../semarang/data/results-*.csv"))
+RAW = sys.argv[1:] or sorted(glob.glob("../semarang/data/results-*.csv")
+                      + glob.glob("../semarang/data/Kota-Semarang*.csv"))
 if not RAW:
     sys.exit("no scrape file given and none found in ../semarang/data/")
 D = "data/semarang"

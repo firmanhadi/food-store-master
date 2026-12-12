@@ -1,4 +1,4 @@
 outlet_layer,radius_m,share_area,share_residents,share_road_length,share_arterial_length,share_minimarkets,share_chain_minimarkets,ratio_minimarkets_to_residents,ratio_minimarkets_to_arterial
-semarang_outlets_best_scrape.parquet,250,0.0276,0.0531,0.0536,0.0902,0.0765,0.0698,1.441,0.848
-semarang_outlets_best_scrape.parquet,500,0.1028,0.1923,0.1795,0.2234,0.2322,0.2209,1.208,1.04
-semarang_outlets_best_scrape.parquet,1000,0.2987,0.4982,0.4645,0.5264,0.5647,0.5853,1.133,1.073
+semarang_outlets_best_scrape.parquet,250,0.0276,0.0531,0.0536,0.0902,0.0766,0.0696,1.442,0.849
+semarang_outlets_best_scrape.parquet,500,0.1028,0.1923,0.1795,0.2234,0.2315,0.2204,1.204,1.036
+semarang_outlets_best_scrape.parquet,1000,0.2987,0.4982,0.4645,0.5264,0.5622,0.5838,1.128,1.068

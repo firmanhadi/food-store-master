@@ -1,0 +1,4 @@
+outcome,n_outlets,observed_share_within_500m,expected_share_within_500m,share_of_street_length_within_500m,observed_over_expected
+chain minimarkets,773,0.2937,0.3131,0.2271,0.938
+all minimarkets,1103,0.2937,0.2951,0.2271,0.995
+warung,5766,0.2768,0.2492,0.2271,1.111

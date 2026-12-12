@@ -1,0 +1,70 @@
+outcome,model,term,rate_ratio,ci_low,ci_high,p_value
+chain minimarkets,M1 market only,market 0-250 m,1.653,1.246,2.193,0.0005
+chain minimarkets,M1 market only,market 250-500 m,1.616,1.257,2.077,0.0002
+chain minimarkets,M1 market only,"market 500-1,000 m",1.404,1.151,1.714,0.0008
+chain minimarkets,"M2 + residents, road class",market 0-250 m,0.838,0.614,1.142,0.2629
+chain minimarkets,"M2 + residents, road class",market 250-500 m,1.005,0.794,1.272,0.9688
+chain minimarkets,"M2 + residents, road class","market 500-1,000 m",0.961,0.79,1.168,0.6881
+chain minimarkets,"M2 + residents, road class",residents (per doubling),1.635,1.38,1.936,0.0
+chain minimarkets,"M2 + residents, road class",arterial road,8.678,7.222,10.428,0.0
+chain minimarkets,"M2 + residents, road class",tertiary road,6.655,5.273,8.4,0.0
+chain minimarkets,M3 + centrality,market 0-250 m,0.788,0.588,1.056,0.1109
+chain minimarkets,M3 + centrality,market 250-500 m,0.941,0.754,1.174,0.5875
+chain minimarkets,M3 + centrality,"market 500-1,000 m",0.947,0.794,1.129,0.5423
+chain minimarkets,M3 + centrality,residents (per doubling),1.214,1.024,1.441,0.0257
+chain minimarkets,M3 + centrality,arterial road,4.968,4.101,6.019,0.0
+chain minimarkets,M3 + centrality,tertiary road,4.054,3.23,5.089,0.0
+chain minimarkets,M3 + centrality,centrality (per 10 pct points),1.305,1.252,1.361,0.0
+chain minimarkets,M4 + kecamatan,market 0-250 m,0.854,0.643,1.134,0.2767
+chain minimarkets,M4 + kecamatan,market 250-500 m,1.024,0.813,1.289,0.8423
+chain minimarkets,M4 + kecamatan,"market 500-1,000 m",1.004,0.853,1.182,0.9576
+chain minimarkets,M4 + kecamatan,residents (per doubling),1.51,1.106,2.062,0.0095
+chain minimarkets,M4 + kecamatan,arterial road,4.797,3.934,5.85,0.0
+chain minimarkets,M4 + kecamatan,tertiary road,3.977,3.137,5.042,0.0
+chain minimarkets,M4 + kecamatan,centrality (per 10 pct points),1.313,1.257,1.373,0.0
+all minimarkets,M1 market only,market 0-250 m,1.658,1.321,2.082,0.0
+all minimarkets,M1 market only,market 250-500 m,1.499,1.206,1.862,0.0003
+all minimarkets,M1 market only,"market 500-1,000 m",1.264,1.078,1.483,0.004
+all minimarkets,"M2 + residents, road class",market 0-250 m,0.975,0.758,1.255,0.8454
+all minimarkets,"M2 + residents, road class",market 250-500 m,1.041,0.855,1.268,0.69
+all minimarkets,"M2 + residents, road class","market 500-1,000 m",0.947,0.809,1.108,0.4929
+all minimarkets,"M2 + residents, road class",residents (per doubling),1.412,1.265,1.578,0.0
+all minimarkets,"M2 + residents, road class",arterial road,6.209,5.341,7.219,0.0
+all minimarkets,"M2 + residents, road class",tertiary road,4.912,3.982,6.06,0.0
+all minimarkets,M3 + centrality,market 0-250 m,0.917,0.72,1.168,0.4839
+all minimarkets,M3 + centrality,market 250-500 m,0.98,0.812,1.182,0.8317
+all minimarkets,M3 + centrality,"market 500-1,000 m",0.928,0.803,1.072,0.3079
+all minimarkets,M3 + centrality,residents (per doubling),1.112,1.002,1.234,0.0456
+all minimarkets,M3 + centrality,arterial road,3.884,3.321,4.542,0.0
+all minimarkets,M3 + centrality,tertiary road,3.236,2.634,3.976,0.0
+all minimarkets,M3 + centrality,centrality (per 10 pct points),1.241,1.207,1.276,0.0
+all minimarkets,M4 + kecamatan,market 0-250 m,0.942,0.735,1.208,0.6394
+all minimarkets,M4 + kecamatan,market 250-500 m,1.012,0.83,1.235,0.9052
+all minimarkets,M4 + kecamatan,"market 500-1,000 m",0.966,0.838,1.115,0.6383
+all minimarkets,M4 + kecamatan,residents (per doubling),1.227,1.039,1.45,0.0158
+all minimarkets,M4 + kecamatan,arterial road,3.741,3.19,4.387,0.0
+all minimarkets,M4 + kecamatan,tertiary road,3.177,2.566,3.933,0.0
+all minimarkets,M4 + kecamatan,centrality (per 10 pct points),1.247,1.21,1.285,0.0
+warung,M1 market only,market 0-250 m,1.599,1.406,1.819,0.0
+warung,M1 market only,market 250-500 m,1.277,1.146,1.423,0.0
+warung,M1 market only,"market 500-1,000 m",1.183,1.074,1.304,0.0007
+warung,"M2 + residents, road class",market 0-250 m,1.452,1.259,1.674,0.0
+warung,"M2 + residents, road class",market 250-500 m,1.198,1.063,1.349,0.0029
+warung,"M2 + residents, road class","market 500-1,000 m",1.133,1.023,1.255,0.0163
+warung,"M2 + residents, road class",residents (per doubling),1.043,1.001,1.087,0.0451
+warung,"M2 + residents, road class",arterial road,1.604,1.385,1.857,0.0
+warung,"M2 + residents, road class",tertiary road,2.03,1.767,2.332,0.0
+warung,M3 + centrality,market 0-250 m,1.373,1.19,1.583,0.0
+warung,M3 + centrality,market 250-500 m,1.144,1.016,1.287,0.026
+warung,M3 + centrality,"market 500-1,000 m",1.103,0.998,1.218,0.054
+warung,M3 + centrality,residents (per doubling),0.938,0.896,0.983,0.0074
+warung,M3 + centrality,arterial road,1.241,1.079,1.428,0.0025
+warung,M3 + centrality,tertiary road,1.619,1.414,1.855,0.0
+warung,M3 + centrality,centrality (per 10 pct points),1.117,1.101,1.133,0.0
+warung,M4 + kecamatan,market 0-250 m,1.465,1.284,1.67,0.0
+warung,M4 + kecamatan,market 250-500 m,1.233,1.096,1.388,0.0005
+warung,M4 + kecamatan,"market 500-1,000 m",1.153,1.056,1.26,0.0015
+warung,M4 + kecamatan,residents (per doubling),1.012,0.957,1.07,0.6858
+warung,M4 + kecamatan,arterial road,1.27,1.107,1.457,0.0007
+warung,M4 + kecamatan,tertiary road,1.667,1.45,1.916,0.0
+warung,M4 + kecamatan,centrality (per 10 pct points),1.119,1.104,1.134,0.0

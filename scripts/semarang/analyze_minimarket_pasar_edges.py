@@ -34,6 +34,7 @@ Inputs:  docs/semarang/verify_pasar-layer-cleaned.csv, data/semarang/osm_semaran
          data/semarang/semarang_outlets_best_scrape.parquet,
          data/semarang/overture_buildings/buildings_semarang.parquet
 Outputs: data/semarang/osm_market_outlines.json            cache of the Overpass answer
+         data/semarang/pasar_p1_outlines.parquet           the outline used for each market
          docs/semarang/verify_minimarket-pasar-edges.csv           city-wide by measure
          docs/semarang/verify_minimarket-pasar-edges-by-market.csv one row per market
 """
@@ -53,6 +54,7 @@ from shapely.geometry import Point, Polygon
 D = "data/semarang"
 DOCS = "docs/semarang"
 CACHE = f"{D}/osm_market_outlines.json"
+OUTLINES = f"{D}/pasar_p1_outlines.parquet"      # used by analyze_minimarket_location_model.py
 R_RULE = 500
 RADII = [250, 500, 1000]
 SNAP_M = 30
@@ -150,6 +152,9 @@ for pt in s_pt:
     s_geom.append(b if b is not None else pt)
 s_geom = np.array(s_geom, dtype=object)
 m_pt, m_geom = np.array(m_pt, dtype=object), np.array(m_geom, dtype=object)
+
+gpd.GeoDataFrame({"market": [m["name"] for m in p1], "kecamatan": [m["kecamatan"] for m in p1],
+                  "outline_source": m_src}, geometry=list(m_geom), crs=UTM).to_parquet(OUTLINES)
 
 h("Outlines")
 area = np.array([g.area for g in m_geom])

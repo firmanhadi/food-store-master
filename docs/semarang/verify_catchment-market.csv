@@ -4,14 +4,14 @@ Pasar Sisingamangaraja,Candisari,23973,16506,0.8601,0.8765,1.0,1
 Pasar Pedurungan,Pedurungan,72644,15872,0.9725,0.9725,1.0,6
 Pasar Rasamala,Banyumanik,43243,15494,0.892,0.892,1.0,5
 Pasar Langgar Indah,Semarang Timur,22337,15087,0.9874,0.9874,0.9937,4
-Pasar Randusari,Semarang Selatan,29504,14637,0.8249,0.8249,0.951,3
+Pasar Randusari,Semarang Selatan,29504,14637,0.8249,0.8249,0.9647,3
 Pasar Dargo,Semarang Timur,18716,14154,0.8602,0.9028,0.9584,2
-Pasar Waru,Gayamsari,35322,13915,0.7741,0.7741,0.9863,2
+Pasar Waru,Gayamsari,35322,13915,0.7741,0.7741,1.0,2
 Pasar Kagok,Candisari,46672,13718,0.9761,0.9821,0.9821,1
 Pasar Prembaen,Semarang Tengah,14350,13662,0.9697,0.9697,0.9924,5
 Pasar Rakyat Peterongan,Semarang Selatan,17206,13259,0.9161,0.9311,0.9847,5
 Pasar Jrakah,Ngaliyan,65490,13106,0.9454,0.9454,1.0,4
-Pasar Srondol,Banyumanik,45467,12894,0.3611,0.6951,0.9586,0
+Pasar Srondol,Banyumanik,45467,12894,0.4732,0.706,0.9586,1
 Pasar Bulu,Semarang Selatan,24384,12699,0.9514,0.9675,0.9919,2
 Pasar Simongan,Semarang Barat,57982,12386,0.9517,0.9517,1.0,2
 Pasar Kapling,Tembalang,27434,12139,0.819,0.819,0.9803,3
@@ -22,7 +22,7 @@ Pasar Karang Ayu,Semarang Barat,81611,11459,0.8305,0.9409,0.9747,1
 Pasar Widosari kemuning,Semarang Tengah,14976,11441,0.8671,0.876,0.8849,4
 Pasar Surtikanti,Semarang Utara,11912,11133,0.954,0.954,1.0,5
 Pasar Damar,Banyumanik,55912,11091,0.9205,0.9289,0.9926,3
-Pasar Genuk,Genuk,49245,11041,0.8143,0.8143,0.9926,2
+Pasar Genuk,Genuk,49245,11041,0.8143,0.8378,0.9926,2
 Pasar Satrio Wibowo,Pedurungan,20880,10577,0.8942,0.8942,0.9847,6
 Pasar Wonodri,Semarang Selatan,20792,10237,0.941,0.941,0.9902,4
 Pasar Sampangan Baru,Gajahmungkur,58618,10098,0.9753,0.9753,1.0,4
@@ -32,27 +32,27 @@ Pasar Gayamsari,Gayamsari,40421,9362,0.8524,0.8524,1.0,1
 Pasar Tanah Mas,Semarang Utara,26543,9281,0.6728,0.6728,0.9582,1
 Pasar Dadapsari,Semarang Utara,9435,9242,0.8419,0.8419,0.9895,3
 Pasar Rejomulyo,Semarang Timur,11853,9137,0.4714,0.4924,0.7029,1
-Pasar Tlogosari,Pedurungan,24192,8657,0.7414,0.7414,0.944,2
+Pasar Tlogosari,Pedurungan,24192,8657,0.7414,0.7414,0.9842,2
 Pasar Krempyeng Banaran,Gunung Pati,34550,8486,0.9211,0.9211,1.0,4
 Pasar Bangetayu,Genuk,51180,7994,0.9759,0.9759,1.0,5
 Pasar Kobong,Semarang Timur,10566,7695,0.8341,0.8718,0.9619,1
 Pasar Ngaliyan,Ngaliyan,88269,7603,0.985,0.985,0.9926,5
-Pasar Suryokusumo,Pedurungan,21199,7539,0.8145,0.8145,0.9703,2
+Pasar Suryokusumo,Pedurungan,21199,7539,0.8145,0.8145,1.0,2
 Pasar Gang Baru,Semarang Tengah,7504,7504,0.8482,0.8482,0.9723,10
 Pasar Jatingaleh,Banyumanik,36017,6380,0.6558,0.6558,0.9652,0
 Pasar Gedawang,Banyumanik,42195,6317,0.8349,0.8349,0.9817,1
 Pasar Mangkang,Ngaliyan,59535,5656,0.5372,0.5372,0.9912,1
-Pasar Atas Sendangmulyo,Tembalang,31454,5548,0.9373,0.9373,0.9844,3
-Pasar Mijen,Mijen,49463,5169,0.917,0.917,0.9585,4
+Pasar Atas Sendangmulyo,Tembalang,31454,5548,0.9373,0.9373,0.9922,3
+Pasar Mijen,Mijen,49463,5169,0.917,0.917,1.0,4
 Pasar BKM Plalangan Makmur,Gunung Pati,55493,4881,1.0,1.0,1.0,1
 Pasar Bukit Jatisari,Mijen,51306,4856,0.8649,0.8649,0.9898,2
-Pasar Ketek Klipang,Tembalang,7601,4477,0.7843,0.7843,0.9807,3
+Pasar Ketek Klipang,Tembalang,7601,4477,0.8216,0.8216,0.9807,3
 Relokasi Pasar Johar,Gayamsari,18060,4316,0.7365,0.7365,0.9842,0
-Pasar Meteseh,Tembalang,29520,4123,0.9775,0.9775,0.9775,3
+Pasar Meteseh,Tembalang,29520,4123,0.9775,0.9775,1.0,3
 Pasar Kokrosono,Semarang Utara,4065,3863,0.7874,0.7874,0.8936,2
 Pasar Gunungpati,Gunung Pati,43354,3857,0.8708,0.8708,1.0,3
-,Semarang Utara,19162,3656,0.663,0.663,0.9433,1
-Pasar Baru Bandardowo,Genuk,25730,3265,0.2924,0.2924,0.8186,0
+,Semarang Utara,19162,3656,0.663,0.663,0.9616,1
+Pasar Baru Bandardowo,Genuk,25730,3265,0.2924,0.3358,0.8186,0
 Pasar Johar,Semarang Tengah,3198,3198,0.5812,0.5812,0.9681,0
 Pasar Unggas Penggaron,Pedurungan,16230,2405,0.7631,0.8203,1.0,0
 Pasar Barito Baru,Pedurungan,7662,1746,0.8448,0.9242,1.0,0

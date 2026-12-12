@@ -1,10 +1,10 @@
 measure,radius_m,n_minimarket,n_within,share_within,n_pasar_with_minimarket,median_minimarkets_per_pasar
-point to point,250,1098,87,0.0792,43,1.0
-point to point,500,1098,257,0.2341,55,5.0
-point to point,1000,1098,622,0.5665,57,18.0
-point to edge,250,1098,104,0.0947,44,2.0
-point to edge,500,1098,298,0.2714,55,6.0
-point to edge,1000,1098,645,0.5874,57,19.0
-edge to edge,250,1098,114,0.1038,45,2.0
-edge to edge,500,1098,306,0.2787,55,6.0
-edge to edge,1000,1098,649,0.5911,57,19.0
+point to point,250,1110,88,0.0793,44,1.0
+point to point,500,1110,259,0.2333,56,5.0
+point to point,1000,1110,626,0.564,57,18.0
+point to edge,250,1110,105,0.0946,45,2.0
+point to edge,500,1110,300,0.2703,56,6.0
+point to edge,1000,1110,649,0.5847,57,19.0
+edge to edge,250,1110,115,0.1036,46,2.0
+edge to edge,500,1110,308,0.2775,56,6.0
+edge to edge,1000,1110,653,0.5883,57,20.0

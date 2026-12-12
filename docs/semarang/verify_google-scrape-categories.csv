@@ -1,781 +1,855 @@
 g_category,assigned_cat,n
-Store,,3289
-Grocery store,toko_kelontong,2648
-Clothing store,,2389
-Coffee shop,,1521
-Home goods store,,959
-General store,toko_kelontong,926
-Deli,,913
-Electronics store,,889
-Bakery,,839
-Convenience store,minimarket,741
-Cell phone store,,689
-Convenience store,toko_kelontong,562
-Asian grocery store,toko_kelontong,546
-Shopping mall,,527
-Women's clothing store,,524
-Building materials store,,458
-Cosmetics store,,388
-Shoe store,,346
-Hardware store,,328
-Computer store,,323
-Perfume store,,315
-Health food store,,310
-Fish store,,305
-Stationery store,,292
-Toy store,,285
-Frozen food store,,284
-Store,toko_kelontong,283
-Furniture store,,261
-Grocery store,,253
-Supermarket,,215
-Warehouse store,,200
-Florist,,185
-Ice cream shop,,183
-Electrical supply store,,175
-Craft store,,161
-Grocery store,minimarket,158
-Baby store,,157
-Gift shop,,155
-Jewelry store,,153
-Pet store,,135
-Fashion accessories store,,131
-Boutique,,131
-Cell phone accessory store,,131
-Health and beauty shop,,130
-Dessert shop,,123
-Herb shop,,120
-Pharmacy,,119
-Fruit and vegetable store,,118
-Vaporizer store,,117
-General store,,115
-Book store,,114
-Children's clothing store,,109
-Cake shop,,107
-Animal feed store,,101
-Car battery store,,99
-Souvenir store,,93
-Paint store,,92
-Department store,,88
-Cafe,,86
-Custom t-shirt store,,85
-Hobby store,,84
-Office supply store,,83
-Watch store,,83
-Bag shop,,82
-Kiosk,toko_kelontong,78
-Bird shop,,76
-Greengrocer,,75
-Store,minimarket,72
-Sportswear store,,70
-Motorcycle parts store,,67
-Herbal medicine store,,63
-Outlet store,,63
-Auto parts store,,63
-Government ration shop,,60
-Appliance store,,59
-Fishing store,,58
-Coffee store,,58
-Vitamin & supplements store,,57
-T-shirt store,,55
-Convenience store,,51
-Home improvement store,,51
-Pet supply store,,51
-Natural goods store,,49
-Wholesaler household appliances,,49
-Tobacco shop,,48
-Outdoor sports store,,48
-Supermarket,toko_kelontong,48
-Beauty supply store,,47
-Tea store,,47
-Tire shop,,47
-Asian grocery store,,46
-Sporting goods store,,46
-Print shop,,46
+Store,,3828
+Grocery store,toko_kelontong,2956
+Clothing store,,2521
+Coffee shop,,2168
+Deli,,1178
+Bakery,,1103
+General store,toko_kelontong,1055
+Home goods store,,1055
+Electronics store,,989
+Cell phone store,,817
+Convenience store,minimarket,756
+Convenience store,toko_kelontong,671
+Shopping mall,,566
+Asian grocery store,toko_kelontong,564
+Building materials store,,545
+Women's clothing store,,534
+Cosmetics store,,407
+Fish store,,384
+Computer store,,369
+Shoe store,,362
+Furniture store,,338
+Store,toko_kelontong,338
+Hardware store,,337
+Health food store,,337
+Perfume store,,331
+Frozen food store,,309
+Stationery store,,303
+Toy store,,298
+Grocery store,,290
+Ice cream shop,,248
+Florist,,242
+Supermarket,,234
+Warehouse store,,214
+Electrical supply store,,185
+Cell phone accessory store,,174
+Gift shop,,174
+Craft store,,170
+Pharmacy,,164
+Grocery store,minimarket,163
+Baby store,,163
+Jewelry store,,159
+Health and beauty shop,,156
+Herb shop,,156
+Pet store,,156
+General store,,149
+Fruit and vegetable store,,148
+Dessert shop,,147
+Cake shop,,144
+Boutique,,142
+Fashion accessories store,,139
+Animal feed store,,129
+Book store,,123
+Vaporizer store,,119
+Car battery store,,119
+Children's clothing store,,114
+Kiosk,toko_kelontong,113
+Cafe,,107
+Souvenir store,,103
+Paint store,,100
+Greengrocer,,97
+Bird shop,,97
+Custom t-shirt store,,93
+Hobby store,,91
+Office supply store,,90
+Department store,,89
+Auto parts store,,88
+Bag shop,,87
+Watch store,,85
+Herbal medicine store,,83
+Motorcycle parts store,,83
+Butcher shop,,81
+Store,minimarket,80
+Government ration shop,,78
+Sportswear store,,71
+Fishing store,,70
+Tobacco shop,,70
+Outlet store,,68
+Print shop,,66
+Vitamin & supplements store,,64
+Pet supply store,,63
+Appliance store,,62
+Coffee store,,61
+Convenience store,,61
+T-shirt store,,60
+Tire shop,,60
+Supermarket,toko_kelontong,60
+Natural goods store,,59
+Pastry shop,,54
+Wholesaler household appliances,,54
+Car dealer,,54
+Tea store,,53
+Home improvement store,,53
+Drinking water supplier,,53
+Car accessories store,,51
+Beauty supply store,,51
+Outdoor sports store,,49
+Thrift store,,49
+Asian grocery store,,48
+Bicycle store,,48
+Sporting goods store,,48
+Batik clothing store,,48
+Hotel supply store,,47
+Lighting store,,47
+Chocolate cafe,,47
+Optician,,47
+Video game rental store,,47
+Tool store,,45
 Supermarket,supermarket,45
-Pastry shop,,45
-Uniform store,,44
-Batik clothing store,,44
-Chocolate cafe,,42
-Bicycle store,,42
-Thrift store,,41
-Hotel supply store,,41
-Youth clothing store,,41
-Car accessories store,,41
-Video game rental store,,40
-Lighting store,,40
-Optician,,39
-Farm shop,,39
-Butcher shop,,39
-Men's clothing store,,37
-Tool store,,37
-Dry fruit store,,36
-Camera store,,36
-Game store,,36
+Dry fruit store,,45
+Uniform store,,45
+Corporate office,,43
+Game store,,43
+Farm shop,,43
+Lumber store,,43
+Youth clothing store,,42
+Camera store,,42
+Men's clothing store,,38
+Cold cut store,,37
 Exercise equipment store,,36
-Corporate office,,33
-Antique store,,32
-Used clothing store,,32
-Air conditioning store,,32
+Auto care products store,,35
+Restaurant,,34
+Air conditioning store,,34
+Antique store,,33
+Rice shop,,33
+Used clothing store,,33
+Curtain store,,32
+Packaging supply store,,32
 Musical instrument store,,31
-Curtain store,,31
-Restaurant,,29
-Car dealer,,29
-Cold cut store,,28
-Rice shop,,27
-Packaging supply store,,27
-Lumber store,,26
-Produce market,,26
-Baking supply store,,25
-Motorcycle repair shop,,25
-Auto care products store,,24
+Motorcycle repair shop,,30
+Tropical fish store,,29
+Medical supply store,,29
+Recording studio,,29
+Dairy store,,29
+Produce market,,28
+Baking supply store,,27
+Bedding store,,26
+Copy shop,,25
+Textile merchant,,25
+Lingerie store,,25
+Baby clothing store,,24
 Novelty store,,24
-Lingerie store,,24
-Tropical fish store,,23
-Bedding store,,23
-Baby clothing store,,23
-Recording studio,,22
-Computer accessories store,,22
-Dairy store,,22
-Washer & dryer store,,21
-Balloon store,,21
-School supply store,,21
-Drinking water supplier,,21
-Notions store,,21
-Tofu shop,,21
-Wholesaler,,20
-Copy shop,,20
-Spice store,,20
-Dry wall supply store,,20
-Video game store,,20
+Spice store,,24
+Kiosk,,24
+Computer accessories store,,24
+Used computer store,,24
+Washer & dryer store,,23
+Market,,23
+Home audio store,,22
+Wholesaler,,22
+Asian household goods store,,22
+Notions store,,22
+School supply store,,22
+Balloon store,,22
+Video game store,,22
+Car stereo store,,22
+Tofu shop,,22
+Organic food store,,21
+Fabric store,,21
+Japanese delicatessen,,21
+Used motorcycle dealer,,20
 Music store,,20
+Dry wall supply store,,20
+Pawn shop,,20
 Supermarket,minimarket,19
-Home audio store,,19
-Organic food store,,19
-Medical supply store,,19
-Asian household goods store,,18
-Fabric store,,18
-Kiosk,,17
-Used computer store,,17
-Kitchen supply store,,17
-Japanese delicatessen,,16
-Car stereo store,,16
-Market,,16
-Pawn shop,,16
+Housing complex,,19
+Nut store,,19
+Donut shop,,19
+Motorsports store,,19
+Screen printing shop,,19
+Kitchen supply store,,19
+Internet shop,,19
+Organic shop,,18
+Tea house,,18
+Warehouse,,17
+Meat products store,,17
+Drug store,,17
+Aquarium shop,,17
+Furniture accessories,,16
+Party store,,16
+Used car dealer,,16
+Wholesale food store,,16
+Event ticket seller,,16
+Store,supermarket,15
 Grocery store,supermarket,15
 Underwear store,,15
+Mobile phone repair shop,,15
 Shelving store,,15
-Internet shop,,15
-Motorsports store,,15
-Store,supermarket,14
-Textile merchant,,14
-Aquarium shop,,14
-Organic shop,,14
-Lapidary,,14
-Jeweler,,14
-Gift wrap store,,14
-Tea house,,14
-Drug store,,14
+Motorcycle dealer,,15
 Outerwear store,,14
-Gift basket store,,13
-Meat products store,,13
-Soup kitchen,,13
-Wallpaper store,,13
-Event ticket seller,,13
-Party store,,13
-Cookie shop,,13
+Lapidary,,14
+Gift wrap store,,14
+Cookie shop,,14
+Soup kitchen,,14
+Jeweler,,14
 Guitar store,,13
-Donut shop,,13
-Warehouse,,13
-Mobile phone repair shop,,12
+Gift basket store,,13
+Motorcycle shop,,13
+Clothes market,,13
+Wallpaper store,,13
+Religious book store,,13
+Digital printing service,,12
+Gourmet grocery store,,12
+Food store,,12
+Doll store,,12
+Handbags shop,,12
+Snack bar,,12
+Outdoor clothing and equipment shop,,12
+Wedding souvenir shop,,12
 Camping store,,12
-Furniture accessories,,12
 Shop supermarket furniture store,,12
-Housing complex,,12
+Acrylic store,,12
+Poultry store,,12
 Carpet store,,12
-Wedding souvenir shop,,11
-Reptile store,,11
-Outdoor clothing and equipment shop,,11
+Bait shop,,12
 Produce market,pasar,11
-Handbags shop,,11
-Religious book store,,11
-Formal wear store,,10
-Chocolate shop,,10
+Sunglasses store,,11
+Smart shop,,11
+Plumbing supply store,,11
+Reptile store,,11
+General store,minimarket,11
+Bubble tea store,,11
+Stamp shop,,11
+Manufacturer,,11
+Computer software store,,11
+,,11
+Window treatment store,,10
+Computer service,,10
+Work clothes store,,10
+Millwork shop,,10
+Tailor,,10
+Sewing machine store,,10
 Food producer,,10
-Clothes market,,10
-Wholesale food store,,10
-Sunglasses store,,10
-Digital printing service,,10
-Doll store,,10
-Food store,,10
-Stamp shop,,10
-Acrylic store,,10
-Gourmet grocery store,,10
-Bar,,9
-General store,minimarket,9
-Motorcycle dealer,,9
-Window treatment store,,9
-Art supply store,,9
-Plumbing supply store,,9
-Sewing machine store,,9
-Work clothes store,,9
-Distribution service,,9
+Chocolate shop,,10
+Goldfish store,,10
+Patisserie,,10
+Variety store,,10
+Mattress store,,10
+Formal wear store,,10
 Convenience store,supermarket,9
-Millwork shop,,9
-Patisserie,,9
-Tailor,,9
-Mattress store,,9
-Bait shop,,9
-Used motorcycle dealer,,8
-Wedding store,,8
-Used car dealer,,8
-Clothing supplier,,8
-Rock shop,,8
-Poultry store,,8
-Costume store,,8
-Handicraft,,8
-Sign shop,,8
-Industrial supermarket,,8
-Nut store,,8
-Liquor store,,8
-Educational supply store,,8
-Motorcycle shop,,8
-Smart shop,,8
-Creperie,,8
+Liquor store,,9
+Bar,,9
+Clothing supplier,,9
+Art supply store,,9
+Distribution service,,9
+Costume store,,9
+Wedding store,,9
+Pipe supplier,,9
+Sign shop,,9
+Children's store,,8
 Beauty products wholesaler,,8
-Manufacturer,,8
+Juice shop,,8
+Handicraft,,8
 Discount supermarket,,8
-Picture frame shop,,7
-Sewing shop,,7
-Tile store,,7
-Screen printing shop,,7
-Children's store,,7
-Bed shop,,7
-Vintage clothing store,,7
-,,7
-Dress store,,7
-Dried seafood store,,7
-Bubble tea store,,7
-General store,supermarket,7
-Flower designer,,7
-Screen printing supply store,,7
-Wine store,,7
-Luggage store,,7
+Second hand store,,8
+Dried seafood store,,8
+Creperie,,8
+Jewelry buyer,,8
+Roofing supply store,,8
+Industrial supermarket,,8
+Flower designer,,8
+Bed shop,,8
+Tea market place,,8
+Rock shop,,8
+Motor vehicle dealer,,8
+Luggage store,,8
+Tennis store,,8
+Sewing shop,,8
+Educational supply store,,8
+Dressmaker,,8
+Woodworking supply store,,8
+Screen printing supply store,,8
+Kite shop,,7
 Trading card store,,7
-Juice shop,,7
+State liquor store,,7
+Housing development,,7
+Dress store,,7
+Beauty product supplier,,7
+Audio visual equipment supplier,,7
 Linens store,,7
-Computer service,,7
-Tennis store,,7
-Costume jewelry shop,,6
-Second hand store,,6
-Diner,,6
-Business center,,6
+Rubber stamp store,,7
+General store,supermarket,7
+Dried flower shop,,7
+Sofa store,,7
+Smoke shop,,7
+Fresh food market,,7
+Picture frame shop,,7
+Wheel store,,7
+Wine store,,7
+Tile store,,7
+Costume jewelry shop,,7
+Business center,,7
+Vintage clothing store,,7
+Mineral water wholesaler,,7
+Wholesale grocer,,6
+Candle store,,6
+Used game store,,6
+Pond fish supplier,,6
 Building materials market,,6
-Pipe supplier,,6
 Running store,,6
-Variety store,,6
-Kite shop,,6
-Electric bicycle store,,6
+Musician,,6
 Hat shop,,6
-State liquor store,,6
+Fitted furniture supplier,,6
+Rubber products supplier,,6
 Bedroom furniture store,,6
-Mineral water wholesaler,,6
-Wheel store,,6
-Snack bar,,6
-Dressmaker,,6
-Dried flower shop,,6
-Audio visual equipment supplier,,6
+Fast food restaurant,,6
+Diner,,6
 Cutlery store,,6
-Woodworking supply store,,6
-Phone repair service,,5
-Jeans shop,,5
-Leather goods store,,5
-Furniture accessories supplier,,5
-Sofa store,,5
-Furniture manufacturer,,5
-Jewelry buyer,,5
-Motor vehicle dealer,,5
-Roofing supply store,,5
-Goldfish store,,5
+Electric motorcycle dealer,,6
+Sports nutrition store,,6
+Electric bicycle store,,6
+Honda dealer,,6
+Indonesian restaurant,,6
+Antique furniture store,,6
 Paper store,,5
-Wholesale grocer,,5
-Computer software store,,5
-Electric motorcycle dealer,,5
-Housing development,,5
+Used book store,,5
+Food products supplier,,5
+Bridal shop,,5
+Aromatherapy supply store,,5
+Phone repair service,,5
+Organic drug store,,5
 Espresso bar,,5
-Honda dealer,,5
-Electronics company,,5
-Popcorn store,,5
-Antique furniture store,,5
-Tea market place,,5
+Used tire shop,,5
+Food manufacturer,,5
+Beauty salon,,5
+Cupcake shop,,5
 Masonry supply store,,5
-Sports nutrition store,,5
-Indonesian restaurant,,5
+Office furniture store,,5
+Nasi restaurant,,5
+Electronics company,,5
+Office equipment supplier,,5
+Leather goods store,,5
+Jeans shop,,5
+Fashion designer,,5
+Kitchen remodeler,,5
+Noodle shop,,5
+Garden furniture shop,,5
+Building materials supplier,,5
+Battery store,,5
+Shipping service,,5
+Glass shop,,5
 Frozen yogurt shop,,5
-Candle store,,5
-Department store,minimarket,4
-Used book store,,4
-Souvenir manufacturer,,4
-Organic drug store,,4
-Army & navy surplus shop,,4
-Butcher shop deli,,4
-Golf shop,,4
-Outlet mall,,4
-Shipping service,,4
-Asian grocery store,minimarket,4
-Office furniture store,,4
-Daihatsu dealer,,4
-Drone shop,,4
-Fireworks store,,4
-Garden furniture shop,,4
-Business park,,4
-Bead store,,4
-Used game store,,4
+Furniture manufacturer,,5
+Frozen food manufacturer,,5
+Furniture accessories supplier,,5
+Popcorn store,,5
 Children's book store,,4
-Fresh food market,,4
-Traditional market,pasar,4
-Invitation printing service,,4
-Office equipment supplier,,4
+Asian grocery store,minimarket,4
+Bead store,,4
+Plant nursery,,4
 Hearing aid store,,4
-Food products supplier,,4
-Aromatherapy supply store,,4
-Rubber products supplier,,4
-Smoke shop,,4
+Souvenir manufacturer,,4
+Outlet mall,,4
+Golf shop,,4
+Butcher shop deli,,4
+Traditional market,,4
+Business park,,4
+Drone shop,,4
+Department store,minimarket,4
+Soft drinks shop,,4
+Used musical instrument store,,4
+Discount supermarket,toko_kelontong,4
+Model shop,,4
 Wholesale jeweler,,4
-Beauty product supplier,,4
+Toiletries store,,4
+Traditional market,pasar,4
+Car repair and maintenance service,,4
+Army & navy surplus shop,,4
+Fireworks store,,4
+Muffler shop,,4
+Courier service,,4
+Electric motor vehicle dealer,,4
+Daihatsu dealer,,4
+Brunch restaurant,,4
+Veterinarian,,4
+Tool rental service,,4
+Dry cleaner,,4
 Tent rental service,,4
-Fast food restaurant,,4
-Rubber stamp store,,4
-Building materials supplier,,4
+Invitation printing service,,4
+Computer support and services,,4
+Market,pasar,4
+Computer desk store,,3
+Catering food and drink supplier,,3
+Countertop store,,3
+Artistic handicrafts,,3
+Restaurant supply store,,3
+Bottled water supplier,,3
+Steel distributor,,3
+Steak house,,3
+Art studio,,3
+Hawker center,,3
+Beverage distributor,,3
+Plastic products supplier,,3
+Plastic products wholesaler,,3
+Discount supermarket,minimarket,3
+Store equipment supplier,,3
+Hunting and fishing store,,3
+Commercial printer,,3
+Department store,supermarket,3
+Sportwear manufacturer,,3
+Electronics wholesaler,,3
+Traditional Kostume store,,3
+Bathroom supply store,,3
+Homeopathic pharmacy,,3
+Asian grocery store,supermarket,3
+E commerce agency,,3
+Clothes and fabric manufacturer,,3
+Egg supplier,,3
+Nail salon,,3
 Plywood supplier,,3
 Soccer store,,3
-Pottery store,,3
-Costume rental service,,3
-Art gallery,,3
-Needlework shop,,3
-Yarn store,,3
-Brunch restaurant,,3
-Commercial printer,,3
-Bridal shop,,3
-Department store,supermarket,3
-Traditional market,,3
-Plant nursery,,3
 Electric generator shop,,3
 Rice wholesaler,,3
-Courier service,,3
-Musician,,3
-Fish farm,,3
-Toiletries store,,3
-Soft drinks shop,,3
-Veterinarian,,3
-Store equipment supplier,,3
-Electronics wholesaler,,3
-Asian grocery store,supermarket,3
-Sportwear manufacturer,,3
-Used tire shop,,3
-Beauty salon,,3
+Produce wholesaler,,3
+Hotel,,3
+Advertising agency,,3
+Scrapbooking store,,3
 Japanese restaurant,,3
-Internet service provider,,3
-Dry cleaner,,3
-Model shop,,3
-Market,pasar,3
-Discount supermarket,minimarket,3
-Plastic products supplier,,3
-Beverage distributor,,3
-Countertop store,,3
+Candy store,,3
+Billiards supply store,,3
+Fish farm,,3
 Silk store,,3
-Steak house,,3
-Japanese grocery store,,3
-Fashion designer,,3
-Steel distributor,,3
-Traditional Kostume store,,3
-Car repair and maintenance service,,3
-Boot store,,3
-Bathroom supply store,,3
-Restaurant supply store,,3
-Frozen food manufacturer,,3
-Photography studio,,3
-Health consultant,,3
+Needlework shop,,3
+Laundry service,,3
+Art gallery,,3
+Hostel,,3
+Costume rental service,,3
+Silk plant shop,,3
 Airsoft supply store,,3
-Hunting and fishing store,,3
-Discount supermarket,toko_kelontong,3
+Yarn store,,3
+Boot store,,3
+Internet service provider,,3
+Chinese medicine store,,3
+Oil change service,,3
+Health food restaurant,,3
+Furniture maker,,3
+Archery store,,3
+Seasonal goods store,,3
+Call shop,,3
+Health consultant,,3
+Japanese grocery store,,3
+Logistics service,,3
+Photography studio,,3
+Clothing wholesaler,,3
 Laundry,,3
-Muffler shop,,3
-Community health center,,2
-Coffee roastery,,2
-Artistic handicrafts,,2
-Advertising agency,,2
-Silk plant shop,,2
-Furniture maker,,2
-Hostel,,2
-Laundry service,,2
-Seasonal goods store,,2
-Video arcade,,2
-Homeopathic pharmacy,,2
-Computer networking service,,2
-Movie theater,,2
-Electronics repair shop,,2
-Logistics service,,2
-Coffee wholesaler,,2
-Kiosk,minimarket,2
+Wood supplier,,3
+Haberdashery,,3
+Pottery store,,3
+Pen store,,3
+Kitchen furniture store,,3
+Gas station,,3
+Delivery service,,2
+Bank,,2
 CD store,,2
-Ceiling supplier,,2
-Used musical instrument store,,2
-Plus size clothing store,,2
-Indoor playground,,2
-Car wash,,2
-Digital printer,,2
-Clothing manufacturer,,2
-Cheese shop,,2
-Food processing equipment,,2
-Bottled water supplier,,2
-Refrigerator store,,2
-Murtabak restaurant,,2
-Suzuki dealer,,2
-Cupcake shop,,2
-Security system supplier,,2
-Electric motor store,,2
-Furniture wholesaler,,2
-Fitted furniture supplier,,2
-Tourist attraction,,2
-Art studio,,2
-Plastic products wholesaler,,2
-Portrait studio,,2
-Music school,,2
-Measuring instruments supplier,,2
-E commerce agency,,2
-Clothes and fabric manufacturer,,2
-Nail salon,,2
-Religious goods store,,2
-Surgical supply store,,2
-Appliance parts supplier,,2
-Computer desk store,,2
-Quilt shop,,2
-Central Javanese restaurant,,2
-Cosmetics wholesaler,,2
-Swimwear store,,2
-Medical office,,2
-Battery store,,2
-Tool rental service,,2
-Candy store,,2
-Catering food and drink supplier,,2
 Flag store,,2
-Homestay,,2
-Clothing wholesaler,,2
-Collectibles store,,2
-Christian book store,,2
-Barber shop,,2
-Korean grocery store,,2
-Haute couture fashion house,,2
-Fitness equipment wholesaler,,2
-Produce wholesaler,,2
-Surplus store,,2
-Oil change service,,2
-Gym,,2
-Pond fish supplier,,2
-Mercedes-Benz dealer,,2
-Computer support and services,,2
-Jewelry designer,,2
-E-commerce service,,2
-Printer ink refill store,,2
-Medical clinic,,2
-Door shop,,2
-Hawker center,,2
-Kitchen remodeler,,2
-Call shop,,2
-Archery store,,2
-Kitchen furniture store,,2
-Electric motor vehicle dealer,,2
-Miniatures store,,2
-Noodle shop,,2
+Quilt shop,,2
+Coffee wholesaler,,2
+Food processing equipment,,2
+Murtabak restaurant,,2
+Computer networking service,,2
+Kiosk,minimarket,2
 Family restaurant,,2
-Meal delivery,,2
-Auto market,,2
-Scrapbooking store,,2
-Safety equipment supplier,,2
-Health food restaurant,,2
-Billiards supply store,,2
-Dairy,,2
-Trophy shop,,2
 Glassware store,,2
+Interior Decorator,,2
+Transportation service,,2
+Digital printer,,2
+Tourist attraction,,2
+Car rental agency,,2
+Clothing manufacturer,,2
+Electric motor store,,2
+Welding supply store,,2
+Skin care clinic,,2
+Haute couture fashion house,,2
+Religious goods store,,2
+Central Javanese restaurant,,2
+Surplus store,,2
+Security system supplier,,2
+Seafood wholesaler,,2
+Dairy,,2
+Rice cracker shop,,2
+Jewelry designer,,2
+Coffee roastery,,2
+Botanica,,2
+Farm,,2
+Cigar shop,,2
+Hydroponics equipment supplier,,2
+Milk delivery service,,2
+Showroom,,2
+Meal delivery,,2
+Mosque,,2
+Fabric wholesaler,,2
+Hot tub store,,2
+Truck accessories store,,2
+Suzuki dealer,,2
+Door shop,,2
+Martial arts supply store,,2
+Collectibles store,,2
+Music school,,2
+Furniture wholesaler,,2
+Appliance parts supplier,,2
+Car wash,,2
+Forklift dealer,,2
+Measuring instruments supplier,,2
+Movie theater,,2
+ATM,,2
+Christian book store,,2
+Unfinished furniture store,,2
+Photography service,,2
+Printer ink refill store,,2
+Safety equipment supplier,,2
+Cheese shop,,2
+Figurine shop,,2
+Massage supply store,,2
 Equipment supplier,,2
 Optometrist,,2
-Gun shop,,2
-Massage supply store,,2
+Auto market,,2
+Barber shop,,2
+Food court,,2
+Gym,,2
+Beach entertainment shop,,2
+Trophy shop,,2
+Community health center,,2
+Electronic parts supplier,,2
+Portrait studio,,2
 Used appliance store,,2
-Chinese medicine store,,2
-Mitsubishi dealer,,2
-Fabric wholesaler,,2
-Pen store,,2
+Box lunch supplier,,2
+Caterer,,2
+Cosmetics wholesaler,,2
+Ranch,,2
+Refrigerator store,,2
+Swimwear store,,2
+Small appliance repair service,,2
+Statuary,,2
+Bike wash,,2
+Mercedes-Benz dealer,,2
+Wood and laminate flooring supplier,,2
+Air conditioning repair service,,2
+Homestay,,2
 Seafood market,,2
-Gas station,,2
+Industrial equipment supplier,,2
+Truck dealer,,2
+Gas shop,,2
+Tattoo shop,,2
+Plus size clothing store,,2
+Korean grocery store,,2
+Video arcade,,2
+Electronics repair shop,,2
+Indoor playground,,2
+Travel agency,,2
+Ceiling supplier,,2
+Toyota dealer,,2
+Gated community,,2
+E-commerce service,,2
+Gun shop,,2
+Fitness equipment wholesaler,,2
+Mitsubishi dealer,,2
 Warehouse store,minimarket,2
-Figurine shop,,2
-Food manufacturer,,2
-Wood supplier,,2
-Martial arts supply store,,2
+Business administration service,,2
+Societe de Flocage,,2
 Bagel shop,,2
-Glass shop,,2
-Haberdashery,,2
-Cigar shop,,1
-Real estate developer,,1
-Warehouse store,supermarket,1
-Internet cafe,,1
-Seblak restaurant,,1
-Wholesale plant nursery,,1
-Shoe repair shop,,1
-Pool hall,,1
-Ayam penyet restaurant,,1
-Home theater store,,1
-Car rental agency,,1
-Amusement park,,1
+Outdoor furniture store,,2
+Surgical supply store,,2
+Medical office,,2
+Medical clinic,,2
+Miniatures store,,2
+Local medical services,,1
+Cleaning products supplier,,1
+Cosmetics industry,,1
+Auto repair shop,,1
+Musical instrument manufacturer,,1
+Salad shop,,1
+Dollar store,,1
+Korean restaurant,,1
+Lawn mower store,,1
+Door warehouse,,1
+Self service car wash,,1
+Cooking class,,1
+Bazar,,1
 Rare book store,,1
+Upholstery shop,,1
 Coffee machine supplier,,1
 Used furniture store,,1
-Bazar,,1
-Cooking class,,1
-Auto broker,,1
-Upholstery shop,,1
+Internet cafe,,1
+Shoe repair shop,,1
+Ayam penyet restaurant,,1
 Graphic designer,,1
-Tour agency,,1
-Chery dealer,,1
-Garden center,,1
 Plastic bag supplier,,1
-Wedding service,,1
-Clock repair service,,1
-Beautician,,1
 Shower door shop,,1
-Scale model club,,1
-Ladder supplier,,1
-Musical instrument manufacturer,,1
+Paintings store,,1
+Dim sum restaurant,,1
 Dive shop,,1
+Social services organization,,1
+Eye care center,,1
 Rehearsal studio,,1
-Dessert restaurant,,1
-Bank,,1
-Electronic parts supplier,,1
-Music producer,,1
-Shoe shining service,,1
-Salad shop,,1
-Local medical services,,1
-Haunted house,,1
-Snowboard shop,,1
-Night market,,1
-Chinese restaurant,,1
-Delivery service,,1
-Pasta shop,,1
-Archery range,,1
 Laboratory,,1
 Bearing supplier,,1
-Chocolate artisan,,1
-Promotional products supplier,,1
-Staple food package,,1
-Interior designer,,1
-Lamination service,,1
-Software company,,1
-Flower market,,1
-Nasi goreng restaurant,,1
-Lawn mower store,,1
-Statuary,,1
-Grill store,,1
-Ice supplier,,1
-Auto repair shop,,1
-City park,,1
-Training center,,1
-Outdoor activity organiser,,1
-Dollar store,,1
-Caterer,,1
-Locks supplier,,1
-Gated community,,1
-Eclectic restaurant,,1
-Ham shop,,1
-Interior plant service,,1
-Spa,,1
-Marketing consultant,,1
-Coin dealer,,1
-Box lunch supplier,,1
-Adventure sports center,,1
-Weight loss service,,1
-Agricultural production,,1
-Hypermarket,supermarket,1
-Janitorial service,,1
-Pizza restaurant,,1
-Skin care clinic,,1
-Leather goods supplier,,1
-Aeromodel shop,,1
-Airline ticket agency,,1
-Truck accessories store,,1
-Mosque,,1
-Western restaurant,,1
-Corporate gift supplier,,1
-Halfway house,,1
-Stationery wholesaler,,1
-Wine bar,,1
-Savings bank,,1
-Building,,1
-Italian restaurant,,1
-Skateboard shop,,1
-Electrical appliance wholesaler,,1
-Fireplace store,,1
-Auto auction,,1
-Photo lab,,1
-Water treatment plant,,1
-Drone service,,1
-MG dealer,,1
-BMW dealer,,1
-Professional and hobby associations,,1
-Seafood wholesaler,,1
-Printing equipment supplier,,1
-Berufsfachschule (vocational school with apprenticeship),,1
-Welding supply store,,1
-Fitness center,,1
-Optical wholesaler,,1
-Travel agency,,1
-Copying supply store,,1
-Parking garage,,1
-Key duplication service,,1
-Hotel,,1
+Foam rubber producer,,1
 Kiosk,supermarket,1
-Preschool,,1
-Coin operated laundry equipment supplier,,1
-Clothing alteration service,,1
-Auto upholsterer,,1
-Cleaning products supplier,,1
-Blinds shop,,1
-Construction equipment supplier,,1
-Self service car wash,,1
-Refrigerator repair service,,1
-Herbalist,,1
-Dim sum restaurant,,1
-Gas shop,,1
-Embroidery service,,1
-Door warehouse,,1
-Dye store,,1
-Fireworks supplier,,1
-Eye care center,,1
-Breakfast restaurant,,1
+Iron and steel store,,1
+Cement supplier,,1
+Grill store,,1
+Household chemicals supplier,,1
+Parking garage,,1
+Agricultural production,,1
+Shopfitter,,1
+Photo lab,,1
+Printing equipment supplier,,1
+Professional and hobby associations,,1
+Berufsfachschule (vocational school with apprenticeship),,1
+Interior designer,,1
+Stationery wholesaler,,1
+Drone service,,1
+Eclectic restaurant,,1
+Electrical appliance wholesaler,,1
+Mercantile development,,1
 Electrical equipment supplier,,1
 Exhibition and trade center,,1
-Night club,,1
-Photography service,,1
-Food and beverage exporter,,1
-Natural stone wholesaler,,1
-Mercantile development,,1
-Industrial engineer,,1
-Indian grocery store,,1
-Bistro,,1
-POS terminal supplier,,1
-Telecommunications service provider,,1
-Japanese sweets restaurant,,1
-Magazine store,,1
-Hypermarket,,1
-Food court,,1
-Fastener supplier,,1
-Leather goods manufacturer,,1
-Bike wash,,1
-Safe & vault shop,,1
-Poster store,,1
-Alcoholic beverage wholesaler,,1
-Meat processor,,1
-Security system installation service,,1
-Chicken restaurant,,1
-Poultry farm,,1
-Korean restaurant,,1
-Music box store,,1
-Photo shop,,1
-Chamber of Commerce,,1
-Marine supply store,,1
-Shopfitter,,1
-Food broker,,1
-Egg supplier,,1
-Seafood store,,1
-Hawker stall,,1
-Tofu restaurant,,1
-Wood and laminate flooring supplier,,1
-Boat dealer,,1
-Oriental goods store,,1
+Seblak restaurant,,1
+Home theater store,,1
+Bonsai plant supplier,,1
+Wholesale plant nursery,,1
+Pool hall,,1
+Housing society,,1
+Real estate developer,,1
+Amusement park,,1
+Seed supplier,,1
+Airline ticket agency,,1
+Fried chicken takeaway,,1
+International airport,,1
+MG dealer,,1
+BMW dealer,,1
+Spa,,1
+DS Automobiles dealer,,1
 Convention center,,1
-Import export company,,1
-Household goods wholesaler,,1
-Sports accessories wholesaler,,1
-Tattoo shop,,1
-Insulator supplier,,1
 Audio visual consultant,,1
-Door manufacturer,,1
+Interior plant service,,1
+Insulator supplier,,1
+Laboratory equipment supplier,,1
+Construction company,,1
+Saree Shop,,1
+Blinds shop,,1
+Ladder supplier,,1
+Fruits wholesaler,,1
+Custom tailor,,1
+Night market,,1
+Marketing agency,,1
+Industrial engineer,,1
+Building,,1
+Skateboard shop,,1
+Hypermarket,supermarket,1
+Savings bank,,1
+Fireplace store,,1
+Holiday home,,1
+Leather goods manufacturer,,1
+Adventure sports center,,1
+Food and beverage exporter,,1
+Night club,,1
+Chicken restaurant,,1
+Natural stone wholesaler,,1
+Alcoholic beverage wholesaler,,1
+Pallet supplier,,1
+Meat processor,,1
+Indian grocery store,,1
+Magazine store,,1
+Food broker,,1
+Bistro,,1
+Safe & vault shop,,1
+Sports accessories wholesaler,,1
+Auto broker,,1
+Warehouse store,supermarket,1
+Cane furniture store,,1
+Appliance repair service,,1
+Drum store,,1
+Traditional teahouse,,1
+City park,,1
+Weight loss service,,1
+Janitorial service,,1
+Pizza restaurant,,1
+Chocolate artisan,,1
+Pasta shop,,1
+Garden building supplier,,1
+American grocery store,,1
+Herbalist,,1
+Motoring club,,1
+Refrigerator repair service,,1
+Dessert restaurant,,1
+Clock repair service,,1
+Promotional products supplier,,1
+Staple food package,,1
+Scale model club,,1
+Vegetable wholesaler,,1
+Nasi goreng restaurant,,1
+Tour agency,,1
+Wedding service,,1
+Fireworks supplier,,1
+Key duplication service,,1
+Coin operated laundry equipment supplier,,1
+Used bicycle shop,,1
+Breakfast restaurant,,1
+Chery dealer,,1
+Holiday apartment rental,,1
+Public medical center,,1
+Used auto parts store,,1
+Leather goods supplier,,1
+Motel,,1
+Metalware producer,,1
+Auto auction,,1
+Company,,1
+Marketing consultant,,1
+Lamp repair service,,1
+Home health care service,,1
+Dairy supplier,,1
+Rental car return location,,1
+Scale supplier,,1
+Chamber of Commerce,,1
+Japanese sweets restaurant,,1
+Oriental goods store,,1
+Telecommunications service provider,,1
+Plast window store,,1
+Honey farm,,1
 Alternative medicine practitioner,,1
+Hypermarket,,1
+Poultry farm,,1
+Household goods wholesaler,,1
+Poster store,,1
+Fastener supplier,,1
+Food seasoning manufacturer,,1
+Ceramics wholesaler,,1
+Equipment rental agency,,1
+Dental supply store,,1
+Vocational school,,1
+Door manufacturer,,1
+Seafood store,,1
+Import export company,,1
+Volvo dealer,,1
+Nissan dealer,,1
+Hawker stall,,1
+Swimming pool supply store,,1
+Computer hardware manufacturer,,1
+Printer repair service,,1
+Smart Car dealer,,1
+Hygiene articles wholesaler,,1
+Propane supplier,,1
+Racing car parts store,,1
+Flooring store,,1
+Musical instrument rental service,,1
+Clothes and fabric wholesaler,,1
+Cake decorating equipment shop,,1
+Wine bar,,1
+Mineral water company,,1
+Auto spring shop,,1
+Haunted house,,1
+Preschool,,1
+Pick your own farm produce,,1
+Snowboard shop,,1
+Beautician,,1
+Event management company,,1
+Barber supply store,,1
+Locks supplier,,1
+Curtain supplier and maker,,1
+Flower market,,1
+Stereo rental store,,1
+Training center,,1
+Outdoor activity organiser,,1
+Salvage yard,,1
+Halfway house,,1
+Software company,,1
+Corporate gift supplier,,1
+Repair service,,1
+Archery range,,1
+Boat dealer,,1
+Marine supply store,,1
+Music box store,,1
+Pond supply store,,1
+Photo shop,,1
+Aeromodel shop,,1
+Child health care center,,1
+Vegetarian cafe and deli,,1
+Bicycle rental service,,1
+Physical fitness program,,1
+Machine repair service,,1
+Health counselor,,1
+Contractor,,1
+Home builder,,1
+Ice supplier,,1
+Lamination service,,1
+Bar tabac,,1
+Comic book store,,1
+Police supply store,,1
+Saw mill,,1
+Brewing supply store,,1
+Water treatment plant,,1
+Playground,,1
+Forklift rental service,,1
+Joiner,,1
+Hair salon,,1
+Auto body shop,,1
+Stationery manufacturer,,1
+Kimono store,,1
+Beer store,,1
+Western apparel store,,1
+Newsstand,,1
+Cat breeder,,1
+Video game rental kiosk,,1
+Event venue,,1
+Truck parts supplier,,1
+Fertilizer supplier,,1
+Suppliers,,1
+Consignment shop,,1
+Rainwater tank supplier,,1
+Utility trailer dealer,,1
+Finishing materials supplier,,1
+Ham shop,,1
+Store fixture supplier,,1
+Glass industry,,1
+Garden center,,1
+Music producer,,1
+Shoe shining service,,1
+Chinese restaurant,,1
+Coin dealer,,1
+Western restaurant,,1
+Italian restaurant,,1
+Fitness center,,1
+Optical wholesaler,,1
+Copying supply store,,1
+Clothing alteration service,,1
+Auto upholsterer,,1
+Construction equipment supplier,,1
+Embroidery service,,1
+Dye store,,1
+POS terminal supplier,,1
+Security system installation service,,1
+Tofu restaurant,,1
 Incense supplier,,1
 Oriental rug store,,1
 Window installation service,,1
 Camera repair shop,,1
-Racing car parts store,,1
-Plast window store,,1
-Printer repair service,,1
-Computer hardware manufacturer,,1
-Swimming pool supply store,,1
-Event venue,,1
 Government office,,1
-Construction company,,1
-Showroom,,1
 Media company,,1
 Historical landmark,,1
-Equipment rental agency,,1
-Food seasoning manufacturer,,1
-Musical instrument rental service,,1
-Clothes and fabric wholesaler,,1
 Laser cutting service,,1
-Flooring store,,1
-Unfinished furniture store,,1
-International airport,,1
-Forklift dealer,,1
-Transportation service,,1
-Toyota dealer,,1
 Sundanese restaurant,,1
-Air conditioning repair service,,1
-Cake decorating equipment shop,,1
-Truck parts supplier,,1
-American grocery store,,1
-Consignment shop,,1
-Milk delivery service,,1
 Computer repair service,,1
-Societe de Flocage,,1
-Business administration service,,1
-Comic book store,,1
 Toy library,,1
-Western apparel store,,1
 Cabinet store,,1
-Newsstand,,1
-Cat breeder,,1
-Farm,,1
-Glass industry,,1
 Auction house,,1
-Ranch,,1
 Violin shop,,1
-Housing society,,1
-Store fixture supplier,,1
-Hydroponics equipment supplier,,1
 Immigration & naturalization service,,1
-Vegetarian cafe and deli,,1
 Wood floor installation service,,1
-Video game rental kiosk,,1
-Paintings store,,1
 Toast restaurant,,1
-Honey farm,,1
-Rice cracker shop,,1
-Repair service,,1
-Home health care service,,1
-Interior Decorator,,1
-Beer store,,1
-Kimono store,,1
-Household chemicals supplier,,1
-Beach entertainment shop,,1
 Yamaha motorcycle dealer,,1
-Outdoor furniture store,,1
-Stationery manufacturer,,1
-Dairy supplier,,1
-Cosmetics industry,,1
-Social services organization,,1
-Botanica,,1
 Electric utility company,,1
 Soccer field,,1
 Lock Store,,1
-Hot tub store,,1
 Scrap metal dealer,,1
