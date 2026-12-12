@@ -1,0 +1,19 @@
+school_set,n_schools,measure,radius_m,n_shops,n_shops_within,share_shops_within,share_all_stores_within,ratio_to_all_stores,n_schools_with_shop,share_schools_with_shop
+A SD/SMP/SMA,805,straight,100,166,21,0.1265,0.1198,1.056,23,0.0286
+A SD/SMP/SMA,805,straight,200,166,61,0.3675,0.3655,1.005,77,0.0957
+A SD/SMP/SMA,805,straight,500,166,146,0.8795,0.8188,1.074,355,0.441
+A SD/SMP/SMA,805,road,100,166,3,0.0181,0.0299,0.604,2,0.0025
+A SD/SMP/SMA,805,road,200,166,18,0.1084,0.1458,0.744,20,0.0248
+A SD/SMP/SMA,805,road,500,166,111,0.6687,0.6152,1.087,185,0.2298
+B SMP/SMA,298,straight,100,166,6,0.0361,0.0394,0.918,7,0.0235
+B SMP/SMA,298,straight,200,166,23,0.1386,0.1419,0.977,27,0.0906
+B SMP/SMA,298,straight,500,166,100,0.6024,0.5052,1.193,144,0.4832
+B SMP/SMA,298,road,100,166,1,0.006,0.0099,0.61,1,0.0034
+B SMP/SMA,298,road,200,166,6,0.0361,0.046,0.786,8,0.0268
+B SMP/SMA,298,road,500,166,58,0.3494,0.2758,1.267,76,0.255
+C all except universities,2495,straight,100,166,58,0.3494,0.3188,1.096,74,0.0297
+C all except universities,2495,straight,200,166,125,0.753,0.6926,1.087,235,0.0942
+C all except universities,2495,straight,500,166,162,0.9759,0.9584,1.018,1049,0.4204
+C all except universities,2495,road,100,166,15,0.0904,0.1133,0.797,16,0.0064
+C all except universities,2495,road,200,166,63,0.3795,0.3917,0.969,84,0.0337
+C all except universities,2495,road,500,166,153,0.9217,0.8635,1.067,559,0.224

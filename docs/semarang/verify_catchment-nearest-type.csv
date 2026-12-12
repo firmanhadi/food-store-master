@@ -1,0 +1,6 @@
+nearest_outlet_type,n_outlets,residents,share_residents,residents_within_500m,share_within_500m
+warung,5166,1408311,0.7688,1216410,0.664
+minimarket,1098,350766,0.1915,306958,0.1676
+supermarket,161,60753,0.0332,51030,0.0279
+market,57,12090,0.0066,10595,0.0058
+none within 500 m,,,,246927,0.1348
