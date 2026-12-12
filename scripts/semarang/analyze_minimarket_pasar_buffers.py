@@ -479,7 +479,8 @@ write(f"{DOCS}/verify_minimarket-pasar-kecamatan.csv",
 write(f"{DOCS}/verify_pasar-layer-cleaned.csv",
       ["pasar_set", "name", "src", "kecamatan", "lat", "lon"],
       [(label, p["name"], p["src"], p["kec"], p["lat"], p["lon"])
-       for label, ps in PASAR_SETS.items() for p in ps])
+       for label, ps in PASAR_SETS.items() for p in ps
+       if p["src"] != "gscrape"])      # Google-derived points are not republished
 write(f"{DOCS}/verify_minimarket-pasar-by-market.csv",
       ["market", "kecamatan", "n_minimarket_within_250m", f"n_minimarket_within_{R_RULE}m",
        f"n_chain_within_{R_RULE}m", "nearest_minimarket_m"],
