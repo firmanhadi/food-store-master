@@ -100,7 +100,7 @@ RE_SUP_FMT, RE_MINI_FMT = words(FORMAT_SUPERMARKET), words(FORMAT_MINIMARKET)
 RE_PASAR_START = re.compile(r"^\s*pasar\b", re.I)
 RE_PASAR_WORD = re.compile(r"\b(pasar|market)\b", re.I)
 # Markets that are not permanent grocery markets, or are a stall inside one.
-RE_PASAR_BAD = re.compile(r"pasar mini|tiban|senggol|minggu|semarangan|pedagang|antik"
+RE_PASAR_BAD = re.compile(r"pasar mini|tiban|senggol|minggu|senin|selasa|rabu|kamis|jumat|sabtu|semarangan|pedagang|antik"
                           r"|onderdil|\bud\b|\bcv\b", re.I)
 CHAIN_NAMES = [("Alfamart", r"alfa\s?mart"), ("Indomaret", r"indomaret|indomart"),
                ("Alfamidi", r"alfamidi"), ("Circle K", r"circle k"), ("Lawson", r"lawson"),
