@@ -18,10 +18,28 @@ tentang Pelaksanaan Penataan Toko Swalayan, Pasal 5, as paraphrased in Dinas Per
 Kota Semarang, "Kajian Toko Swalayan Kota Semarang Pada Tahun 2024" (p. 9): minimarkets
 may be sited on any road network system, and the distance is set at "paling dekat dalam
 radius 500 (lima ratus) meter dari pasar rakyat".
-!! Read from the city's own study, not from the Perwal text itself. Get the Perwal (and
-   its parent, Perda Kota Semarang No. 1 Tahun 2014) from JDIH before publication, and
-   check whether outlets licensed before 2014 are exempt.
-   Do not confuse with Kabupaten Semarang (Perda 9/2024), which uses 1 km.
+Checked against the texts on the BPK regulation database (peraturan.bpk.go.id, read
+2026-12-12):
+  Perwal 39/2014 (set 15 December 2014), Pasal 5 ayat (2): "Penataan jarak pendirian
+    minimarket ... ditetapkan paling dekat dalam radius 500 (lima ratus) meter dari Pasar
+    Rakyat." Pasal 9 sets the same 500 m for supermarkets, department stores, hypermarkets
+    and wholesalers, and says that distance is measured between the outermost parcel
+    boundaries of the store and of the nearest Pasar Rakyat. Pasal 5 states no measuring
+    method for minimarkets. This script measures point to point, so against a parcel-edge
+    reading it understates how many outlets are inside the radius.
+    Pasal 1: a minimarket is a self-service store with under 400 m2 of sales floor; a
+    Pasar Rakyat may be run by government, a private party or a state/city enterprise, so
+    the rule is not limited to city-managed markets.
+    The BPK copy is a scan with pages missing (8 pages, article numbers skip), so
+    articles not seen here may add conditions.
+  Perda 1/2014 (16 April 2014), Pasal 5 d: minimarkets may be sited on any road network
+    system. Pasal 6: number and distance to traditional markets "atau toko eceran
+    tradisional" are set by Perwal. Pasal 35 lists the articles that carry administrative
+    sanctions and does not include Pasal 5 or 6. Pasal 36 (transitional) requires existing
+    stores to obtain permits within 12 months; it states no exemption from, and no duty to
+    meet, the distance for outlets already operating.
+Not checked: whether either text has been amended or replaced since 2014.
+Do not confuse with Kabupaten Semarang (Perda 9/2024), which uses 1 km.
 
 Layers
 ------
