@@ -1,17 +1,17 @@
-kecamatan,pop_worldpop_2020,n_minimarket,minimarket_per_10k,n_pasar_p1,minimarket_per_pasar,n_minimarket_within_500m,share_within
-Banyumanik,185648,99,5.333,5,19.8,17,0.1717
-Candisari,67301,39,5.795,3,13.0,16,0.4103
-Gajahmungkur,84333,41,4.862,1,41.0,9,0.2195
-Gayamsari,60334,36,5.967,3,12.0,2,0.0556
-Genuk,133901,51,3.809,3,17.0,7,0.1373
-Gunung Pati,147216,49,3.328,3,16.33,9,0.1837
-Mijen,115127,66,5.733,2,33.0,7,0.1061
-Ngaliyan,178195,74,4.153,4,18.5,14,0.1892
-Pedurungan,159164,97,6.094,6,16.17,22,0.2268
-Semarang Barat,183319,88,4.8,2,44.0,12,0.1364
-Semarang Selatan,72475,48,6.623,5,9.6,15,0.3125
-Semarang Tengah,64170,77,11.999,5,15.4,51,0.6623
-Semarang Timur,59367,32,5.39,4,8.0,13,0.4062
-Semarang Utara,101369,40,3.946,7,5.71,21,0.525
-Tembalang,170410,87,5.105,4,21.75,12,0.1379
-Tugu,49590,25,5.041,0,,3,0.12
+outlet_layer,kecamatan,pop_worldpop_2020,n_minimarket,minimarket_per_10k,n_pasar_p1,minimarket_per_pasar,n_minimarket_within_500m,share_within,n_toko_kelontong,toko_kelontong_per_10k,toko_kelontong_per_minimarket
+semarang_outlets_best_scrape.parquet,Banyumanik,185648,114,6.141,5,22.8,19,0.1667,241,12.982,2.114
+semarang_outlets_best_scrape.parquet,Candisari,67301,43,6.389,3,14.33,16,0.3721,141,20.951,3.279
+semarang_outlets_best_scrape.parquet,Gajahmungkur,84333,53,6.285,1,53.0,11,0.2075,149,17.668,2.811
+semarang_outlets_best_scrape.parquet,Gayamsari,60334,40,6.63,3,13.33,3,0.075,161,26.685,4.025
+semarang_outlets_best_scrape.parquet,Genuk,133901,77,5.75,3,25.67,13,0.1688,451,33.681,5.857
+semarang_outlets_best_scrape.parquet,Gunung Pati,147216,66,4.483,3,22.0,11,0.1667,248,16.846,3.758
+semarang_outlets_best_scrape.parquet,Mijen,115127,67,5.82,2,33.5,7,0.1045,23,1.998,0.343
+semarang_outlets_best_scrape.parquet,Ngaliyan,178195,82,4.602,4,20.5,16,0.1951,238,13.356,2.902
+semarang_outlets_best_scrape.parquet,Pedurungan,159164,122,7.665,6,20.33,26,0.2131,534,33.55,4.377
+semarang_outlets_best_scrape.parquet,Semarang Barat,183319,108,5.891,2,54.0,15,0.1389,352,19.201,3.259
+semarang_outlets_best_scrape.parquet,Semarang Selatan,72475,59,8.141,5,11.8,21,0.3559,133,18.351,2.254
+semarang_outlets_best_scrape.parquet,Semarang Tengah,64170,79,12.311,5,15.8,52,0.6582,72,11.22,0.911
+semarang_outlets_best_scrape.parquet,Semarang Timur,59367,37,6.232,4,9.25,15,0.4054,135,22.74,3.649
+semarang_outlets_best_scrape.parquet,Semarang Utara,101369,52,5.13,7,7.43,26,0.5,282,27.819,5.423
+semarang_outlets_best_scrape.parquet,Tembalang,170410,114,6.69,4,28.5,19,0.1667,514,30.162,4.509
+semarang_outlets_best_scrape.parquet,Tugu,49590,26,5.243,0,,4,0.1538,42,8.469,1.615

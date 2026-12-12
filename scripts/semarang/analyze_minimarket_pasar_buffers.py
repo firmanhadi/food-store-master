@@ -40,7 +40,17 @@ Markets: the `pasar` category of the same file. It is classified from names and 
   Neither set is the official list of city-managed markets. That list (Dinas Perdagangan)
   is the layer the regulation most likely refers to and should replace P1/P2 when obtained.
 
-Inputs:  data/semarang/semarang_outlets_best.parquet
+  With the Google scrape merged in (import_google_scrape.py) a third set appears:
+    P3  OSM + Google scrape  adds the few markets the "stores" scan returned
+  and section 3 reports toko kelontong (warung) per kecamatan. The scan did not cover
+  the whole city (see verify_google-scrape-coverage.csv), so warung counts are floors and
+  are not comparable between well and poorly scanned districts.
+
+Usage:   python3 scripts/semarang/analyze_minimarket_pasar_buffers.py [outlets.parquet]
+         default: semarang_outlets_best_scrape.parquet if it exists, else
+         semarang_outlets_best.parquet. The layer used is printed and written to the CSVs.
+
+Inputs:  data/semarang/semarang_outlets_best[_scrape].parquet
          data/semarang/semarang_kecamatan.geojson
          data/semarang/worldpop_semarang_2020.tif
 Outputs: docs/semarang/verify_minimarket-pasar-buffers.csv     city-wide, by set and radius
@@ -51,6 +61,7 @@ import csv
 import json
 import os
 import re
+import sys
 
 import duckdb
 import numpy as np
@@ -60,7 +71,10 @@ from shapely.geometry import Point, shape
 from shapely.prepared import prep
 
 D = "data/semarang"
-OUTLETS = f"{D}/semarang_outlets_best.parquet"
+OUTLETS = (sys.argv[1] if len(sys.argv) > 1 else
+           next(p for p in (f"{D}/semarang_outlets_best_scrape.parquet",
+                            f"{D}/semarang_outlets_best.parquet") if os.path.exists(p)))
+LAYER = os.path.basename(OUTLETS)
 KEC = f"{D}/semarang_kecamatan.geojson"
 POP = f"{D}/worldpop_semarang_2020.tif"
 DOCS = "docs/semarang"
@@ -90,8 +104,10 @@ def chain_of(name):
     n = (name or "").lower()
     if "alfamart" in n:
         return "Alfamart"
-    if "indomaret" in n:
+    if "indomaret" in n or "indomart" in n:
         return "Indomaret"
+    if "alfamidi" in n:
+        return "Alfamidi"
     return "other"
 
 
@@ -120,16 +136,16 @@ with rasterio.open(POP) as r:
 con = duckdb.connect()
 rows = con.execute(
     f"select cat, name, src, lat, lon from read_parquet('{OUTLETS}') "
-    "where cat in ('minimarket', 'pasar')"
+    "where cat in ('minimarket', 'pasar', 'toko_kelontong')"
 ).fetchall()
 
-mini, pasar_raw = [], []
+mini, pasar_raw, warung = [], [], []
 for cat, name, src, lat, lon in rows:
     k = kecamatan_of(lat, lon)
     if k is None:                       # outside Kota Semarang
         continue
     rec = {"name": name or "", "src": src or "", "lat": lat, "lon": lon, "kec": k}
-    (mini if cat == "minimarket" else pasar_raw).append(rec)
+    {"minimarket": mini, "pasar": pasar_raw, "toko_kelontong": warung}[cat].append(rec)
 
 n_pasar_all = sum(1 for r in rows if r[0] == "pasar")
 n_mini_all = sum(1 for r in rows if r[0] == "minimarket")
@@ -151,11 +167,17 @@ PASAR_SETS = {
     "P1 OSM only": clean_pasar(pasar_raw, lambda r: r["src"] == "osm"),
     "P2 OSM + Overture": clean_pasar(
         pasar_raw,
-        lambda r: r["src"] == "osm" or r["name"].lower().startswith("pasar"),
+        lambda r: r["src"] == "osm"
+        or (r["src"] != "gscrape" and r["name"].lower().startswith("pasar")),
     ),
 }
+if any(r["src"] == "gscrape" for r in pasar_raw):
+    PASAR_SETS["P3 OSM + Google scrape"] = clean_pasar(
+        pasar_raw, lambda r: r["src"] in ("osm", "gscrape"))
 
 h("Layers")
+print(f"  outlet layer: {OUTLETS}")
+print(f"  toko kelontong (warung): {len(warung):,} inside the city")
 print(f"  minimarkets: {n_mini_all:,} in file, {len(mini):,} inside the city")
 print(f"  pasar:       {n_pasar_all:,} in file, {len(pasar_raw):,} inside the city")
 for label, ps in PASAR_SETS.items():
@@ -190,9 +212,9 @@ for label, ps in PASAR_SETS.items():
         print(f"  {r:>6,}m {int(inside.sum()):>15,} {inside.mean() * 100:>6.1f}% "
               f"{with_any:>17,} {with_any / len(ps) * 100:>6.1f}% "
               f"{float(np.median(per_market)):>18.1f}")
-        for chain in ["all", "Alfamart", "Indomaret", "other"]:
+        for chain in ["all", "Alfamart", "Indomaret", "Alfamidi", "other"]:
             sel = np.ones(len(mini), bool) if chain == "all" else m_chain == chain
-            out_rows.append((label, len(ps), r, chain, int(sel.sum()),
+            out_rows.append((LAYER, label, len(ps), r, chain, int(sel.sum()),
                              int((inside & sel).sum()),
                              round(float((inside & sel).sum() / max(sel.sum(), 1)), 4),
                              with_any, round(with_any / len(ps), 4)))
@@ -206,7 +228,8 @@ p1 = PASAR_SETS["P1 OSM only"]
 near_p1 = dist_matrix(p1).min(axis=1) <= R_RULE
 kec_rows = []
 print(f"  {'kecamatan':20s} {'pop':>9s} {'mini':>5s} {'/10k':>6s} {'pasar':>6s} "
-      f"{'mini/pasar':>11s} {'mini<=R':>8s} {'share':>7s}")
+      f"{'mini/pasar':>11s} {'mini<=R':>8s} {'share':>7s} {'warung':>7s} {'/10k':>6s} "
+      f"{'warung/mini':>12s}")
 for name, _ in sorted(kec, key=lambda t: t[0]):
     sel = np.array([m["kec"] == name for m in mini])
     n_m = int(sel.sum())
@@ -215,15 +238,20 @@ for name, _ in sorted(kec, key=lambda t: t[0]):
     per10k = n_m / pop[name] * 10000 if pop[name] else float("nan")
     ratio = n_m / n_p if n_p else float("nan")
     share = n_in / n_m if n_m else float("nan")
+    n_w = sum(1 for w in warung if w["kec"] == name)
+    w10k = n_w / pop[name] * 10000 if pop[name] else float("nan")
+    wpm = n_w / n_m if n_m else float("nan")
     print(f"  {name:20s} {pop[name]:>9,.0f} {n_m:>5,} {per10k:>6.2f} {n_p:>6,} "
-          f"{ratio:>11.1f} {n_in:>8,} {share * 100:>6.1f}%")
-    kec_rows.append((name, round(pop[name]), n_m, round(per10k, 3), n_p,
+          f"{ratio:>11.1f} {n_in:>8,} {share * 100:>6.1f}% {n_w:>7,} {w10k:>6.2f} {wpm:>12.2f}")
+    kec_rows.append((LAYER, name, round(pop[name]), n_m, round(per10k, 3), n_p,
                      "" if not n_p else round(ratio, 2), n_in,
-                     "" if not n_m else round(share, 4)))
+                     "" if not n_m else round(share, 4), n_w, round(w10k, 3),
+                     "" if not n_m else round(wpm, 3)))
 tot_pop = sum(pop.values())
 print(f"  {'Kota Semarang':20s} {tot_pop:>9,.0f} {len(mini):>5,} "
       f"{len(mini) / tot_pop * 10000:>6.2f} {len(p1):>6,} {len(mini) / len(p1):>11.1f} "
-      f"{int(near_p1.sum()):>8,} {near_p1.mean() * 100:>6.1f}%")
+      f"{int(near_p1.sum()):>8,} {near_p1.mean() * 100:>6.1f}% {len(warung):>7,} "
+      f"{len(warung) / tot_pop * 10000:>6.2f} {len(warung) / len(mini):>12.2f}")
 
 # ---- outputs -------------------------------------------------------------------------
 os.makedirs(DOCS, exist_ok=True)
@@ -239,12 +267,14 @@ def write(path, header, data):
 
 h("Outputs")
 write(f"{DOCS}/verify_minimarket-pasar-buffers.csv",
-      ["pasar_set", "n_pasar", "radius_m", "chain", "n_minimarket", "n_within",
+      ["outlet_layer", "pasar_set", "n_pasar", "radius_m", "chain", "n_minimarket", "n_within",
        "share_within", "n_pasar_with_minimarket", "share_pasar_with_minimarket"],
       out_rows)
 write(f"{DOCS}/verify_minimarket-pasar-kecamatan.csv",
-      ["kecamatan", "pop_worldpop_2020", "n_minimarket", "minimarket_per_10k", "n_pasar_p1",
-       "minimarket_per_pasar", f"n_minimarket_within_{R_RULE}m", "share_within"],
+      ["outlet_layer", "kecamatan", "pop_worldpop_2020", "n_minimarket",
+       "minimarket_per_10k", "n_pasar_p1", "minimarket_per_pasar",
+       f"n_minimarket_within_{R_RULE}m", "share_within", "n_toko_kelontong",
+       "toko_kelontong_per_10k", "toko_kelontong_per_minimarket"],
       kec_rows)
 write(f"{DOCS}/verify_pasar-layer-cleaned.csv",
       ["pasar_set", "name", "src", "kecamatan", "lat", "lon"],
